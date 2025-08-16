@@ -1,0 +1,132 @@
+body{
+    margin: 0px;
+    padding: 0px;
+
+}
+
+
+#a{
+    height: 150px;
+    width: 1345px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    opacity: 0.8;
+    background-color: lightblue;
+}
+
+#a:hover{
+    transform: scale(1.2);
+    opacity: 2;
+}
+
+#b{
+    height: 100px;
+    width: 1345px;
+    position: absolute;
+}
+
+#c{
+    height: 400px;
+    width: 1345px;
+    margin-top: 755px;
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+
+.myvdo{
+    right: 0;
+    bottom: 0;
+    height: 100px;
+}
+
+@media (min-aspect-ratio: 16/9){
+    .myvdo{
+        width: 100%;
+        height: auto;
+    }
+}
+    
+@media (max-aspect-ratio: 16/9){
+    .myvdo{
+        width: 100%;
+        height: auto;
+    }
+}
+
+#indiagate{
+    height: 350px;
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid black;
+    margin-top: 40px;
+
+    
+}
+
+#indiagate:hover{
+    box-shadow: 5px 5px 8px black;
+}
+
+img{
+    height: 200px;
+    width: 250px;
+    
+}
+
+h5{
+    margin-left: 8px;
+    font-size: 15px;
+}
+
+#lotustemple{
+     height: 350px;
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid black;
+    margin-top: 40px;
+}
+
+#lotustemple:hover{
+     box-shadow: 5px 5px 8px black;
+}
+
+#qutubminar{
+    height: 350px;
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid black;
+    margin-top: 40px;
+
+    
+}
+
+#qutubminar:hover{
+     box-shadow: 5px 5px 8px black;
+}
+
+#redfort{
+    height: 350px;
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid black;
+    margin-top: 40px;
+
+    
+}
+
+#redfort:hover{
+    box-shadow: 5px 5px 8px black;
+}
+marquee{
+    height: 100%;
+    color: white;
+    background-color: black;
+}
